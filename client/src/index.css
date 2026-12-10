@@ -1,0 +1,5 @@
+@tailwind base; @tailwind components; @tailwind utilities;
+body { font-family: 'Bricolage Grotesque', sans-serif; @apply bg-green-50 text-gray-900; }
+input, select, textarea { @apply border border-gray-300 rounded px-3 py-2 bg-white w-full; }
+button { @apply bg-leaf text-white rounded px-3 py-2 disabled:opacity-40; }
+.box { @apply bg-white border border-green-200 rounded-lg p-4 space-y-2; }
